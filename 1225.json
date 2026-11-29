@@ -5,14 +5,158 @@
   "sites": [
         {
             "key": "csp_Doudou",
-            "name": "新国际8K🌀首页",
+            "name": "新国际8K首页",
              "type": 3,
             "api": "csp_Douban",
             "searchable": 0,
             "quickSearch":0
           },
- 
- 
+      {
+            "key": "Emby_JS",
+            "name": "EMBY• APP",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+         {
+
+      "key": "t1_dian_ying_tian_tang_02",
+
+      "name": "电影• 天堂",
+
+      "type": 1,
+
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list",
+
+      "searchable": 1,
+
+      "quickSearch": 0,
+
+      "filterable": 0,
+
+      "changeable": 0,
+
+      "playUrl": "json:https://py.doube.eu.org/parse_dytt?url=",
+
+      "categories": [
+
+        "动作片",
+
+        "喜剧片",
+
+        "爱情片",
+
+        "科幻片",
+
+        "恐怖片",
+
+        "剧情片",
+
+        "战争片",
+
+        "国产剧",
+
+        "香港剧",
+
+        "韩国剧",
+
+        "欧美剧",
+
+        "记录片",
+
+        "台湾剧",
+
+        "日本剧",
+
+        "海外剧",
+
+        "泰国剧",
+
+        "大陆综艺",
+
+        "港台综艺",
+
+        "日韩综艺",
+
+        "欧美综艺",
+
+        "国产动漫",
+
+        "日韩动漫",
+
+        "欧美动漫",
+
+        "港台动漫",
+
+        "伦理片",
+
+        "短剧",
+
+        "动画片"
+
+      ]
+
+    },
+    {
+
+      "key": "py_韩剧",
+
+      "name": "韩剧• 蓝光",
+
+      "type": 3,
+
+      "api": "https://bitbucket.org/guot55/bhmb/raw/main/TVBoxOSC/tvbox/py/%E9%9F%A9%E5%89%A7.py",
+
+      "searchable": 1,
+
+      "quickSearch": 0,
+
+      "filterable": 0,
+
+      "changeable": 0
+
+    },
+
+    {
+
+      "key": "飞快TV[推]",
+
+      "name": "飞快4K• 聚合",
+
+      "type": 3,
+
+      "api": "https://bitbucket.org/guot55/bh668/raw/main/%E9%A3%9E%E5%BF%ABTV.py",
+
+      "searchable": 1,
+
+      "changeable": 1,
+
+      "quickSearch": 1,
+
+      "filterable": 1
+
+    },
+
+
+    {
+
+      "key": "EMBY_JS",
+
+      "name": "锦盒MAX4K• 臻享",
+
+      "type": 3,
+
+      "api": "https://bitbucket.org/guot55/bhmb/raw/main/TVBoxOSC/tvbox/js/emby.js",
+
+      "searchable": 1,
+
+      "quickSearch": 1,
+
+      "filterable": 1
+
+    },
         {
             "key": "一起影视",
             "name": "一起 • APP",
