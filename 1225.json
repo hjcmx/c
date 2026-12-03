@@ -605,6 +605,51 @@
                 "site": "https://www.hkybqufgh.com,https://www.sizhengxt.com,https://www.sizhengxt.com"
             }
         },
+  {"key":"奇奇",      
+   "name":"爱在🔹心意",      
+   "type":3,            
+         "jar": "./lib/jp.png",   
+   "api":"./js/drpy2.min.js",      
+   "ext":"./js/奇奇.js"},   
+   
+   {"key":"果果",      
+   "name":"茫茫🔹人海",      
+   "type":3,           
+           "jar": "./lib/jp.png",    
+   "api":"./js/drpy2.min.js",      
+   "ext":"./js/果果.js"},
+   
+   
+   {"key":"酷酷",      
+   "name":"悠悠🔹岁月",      
+   "type":3,            
+         "jar": "./lib/jp.png",   
+   "api":"./js/drpy2.min.js",      
+   "ext":"./js/酷酷.js"},
+      {
+            "key": "cat_优夏网",
+            "name": "游侠🔹视频",
+            "type": 3,
+            "api": "./js/优夏.js",
+            "style": {
+                "type": "rect",
+                "ratio": 1
+            },
+            "changeable": 1
+        },
+          
+               
+    
+        {
+      "key": "农民影视",
+      "name": "农民🔹影拭",
+      "type": 3,
+      "api": "csp_XYQHiker",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "./lib/农民影视.json"
+    },
 
 
         {
@@ -677,16 +722,17 @@
             "quickSearch": 1,
             "filterable": 1
         },
-        {
-            "key": "[瑟]麻豆AI",
-            "name": "[瑟]麻豆AI｜短剧",
+           {
+            "key": "X红颜剧",
+            "name": "[瑟]X红颜｜短剧",
             "type": 3,
-            "api": "./py/[瑟]麻豆AI.py",
+            "api": "./py/X红颜.py",
             "searchable": 1,
             "changeable": 1,
             "quickSearch": 1,
             "filterable": 1
         },
+   
         {
             "key": "[瑟]熊猫直播",
             "name": "[瑟]熊猫直播",
@@ -698,8 +744,8 @@
             "filterable": 1
         },
      {
-            "key": "[瑟]居屋短剧",
-            "name": "[瑟]居屋短剧｜影视",
+            "key": "居屋短剧",
+            "name": "居屋短剧｜短剧",
             "type": 3,
             "api": "./py/[瑟]居屋短剧.py",
             "searchable": 1,
@@ -717,16 +763,7 @@
             "quickSearch": 1,
             "filterable": 1
         },
-        {
-            "key": "X红颜剧",
-            "name": "X红颜｜短剧",
-            "type": 3,
-            "api": "./py/X红颜.py",
-            "searchable": 1,
-            "changeable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
+ 
        
         {
             "key": "独播影视",
