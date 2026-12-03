@@ -548,36 +548,65 @@
             "quickSearch": 1,
             "filterable": 1
         },
-        {
-            "key": "livehubZB",
-            "name": "livehub｜直播",
-            "type": 3,
-            "api": "./py/livehub.py",
-            "searchable": 1,
-            "changeable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-     {
-            "key": "央卫ZB",
-            "name": "央卫｜直播",
-            "type": 3,
-            "api": "./py/央卫.py",
-            "searchable": 1,
-            "changeable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
       {
-            "key": "soop直播",
-            "name": "soop｜直播",
+      "key": "央库云",
+      "name": "央视🔹大全",
+      "type": 3,
+      "api": "./py/央库云.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "央视影视",
+      "name": "央视🔹栏目",
+      "type": 3,
+      "api": "./py/央视影视.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+            "key": "py_瓜子",
+            "name": "瓜子🔹影院",
             "type": 3,
-            "api": "./py/soop直播.py",
+            "api": "./py/瓜娃子.py",
             "searchable": 1,
             "changeable": 1,
             "quickSearch": 1,
-            "filterable": 1
+            "filterable": 1,
+            "playerType": 2
         },
+   {
+            "key": "py_瓜瓜子",
+            "name": "呱子🔹备用",
+            "type": 3,
+            "api": "./py/瓜子.py",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "playerType": 2
+        },   
+ {
+            "key": "py_金牌",
+            "name": "金牌🔹备用",
+            "type": 3,
+            "api": "./py/金牌影视.py",
+            "style": {
+                "type": "rect",
+                "ratio": 1
+            },
+            "ext": {
+                "site": "https://www.hkybqufgh.com,https://www.sizhengxt.com,https://www.sizhengxt.com"
+            }
+        },
+
+
         {
             "key": "新云帧享",
             "name": "新云帧享｜影剧",
