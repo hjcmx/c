@@ -638,7 +638,13 @@
             "changeable": 1
         },
           
-               
+         {
+            "key": "瓜子.js",
+            "name": "📱瓜子ʲˢ｜APP",
+            "type": 3,
+            "api": "./js/瓜子.js",
+            "changeable": 0
+        },      
     
         {
       "key": "农民影视",
