@@ -12,6 +12,16 @@
             "quickSearch":0
           },
       {
+      "key": "豆瓣[JS]",
+      "name": "✨豆瓣热推💢",
+      "type": 3,
+      "api": "https://jihulab.com/cktx/aa/-/raw/master/lib/drpy2.min.js",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "https://gitlab.com/cktx/tv/-/raw/main/盒锦_豆瓣.min.js"
+    },
+      {
             "key": "Emby_JS",
             "name": "EMBY• APP",
             "type": 3,
