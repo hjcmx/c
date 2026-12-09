@@ -690,6 +690,34 @@
             "api": "./py/[影视]pomo影视.py"
         },
 
+          {
+            "key": "[影视]PTT影视.py",
+            "name": "PTT影视.py",
+            "type": 3,
+            "api": "./py/[影视]PTT影视.py"
+        },
+
+          {
+            "key": "[影视]TVB云播.py",
+            "name": "TVB云播.py",
+            "type": 3,
+            "api": "./py/[影视]TVB云播.py"
+        },
+
+          {
+            "key": "[影视]vip影院.py",
+            "name": "vip影院.py",
+            "type": 3,
+            "api": "./py/[影视]vip影院.py"
+        },
+    
+          {
+            "key": "[影视]X影视.py",
+            "name": "X影视.py",
+            "type": 3,
+            "api": "./py/[影视]X影视.py"
+        },
+
      {
             "key": "居屋短剧",
             "name": "居屋短剧｜短剧",
