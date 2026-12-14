@@ -501,7 +501,19 @@
             "quickSearch": 1,
             "filterable": 1,
             "playerType": 2
+        },
+ {
+            "key": "py瓜瓜子",
+            "name": "呱子2🔹备用",
+            "type": 3,
+            "api": "./py/guazi.py",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "playerType": 2
         },   
+    
  {
             "key": "py_金牌",
             "name": "金牌🔹备用",
@@ -516,7 +528,17 @@
             }
         },
 
- 
+  {
+            "key": "py安博",
+            "name": "安博🔹影视",
+            "type": 3,
+            "api": "./py/anbo.py",
+            "searchable": 1,
+            "changeable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "playerType": 2
+        },   
           
   
     
