@@ -510,6 +510,17 @@
       "filterable": 1,
       "playerType": 2
     },
+       {
+      "key": "央库PY",
+      "name": "央视PY🔹大全",
+      "type": 3,
+      "api": "./py/ysp.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
     {
             "key": "py_瓜子",
             "name": "瓜子🔹影院",
