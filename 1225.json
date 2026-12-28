@@ -1269,6 +1269,32 @@
             "api": "https://bitbucket.org/guot55/bhkj/raw/main/TVBoxOSC/tvbox/js/drpy2.min.js",
             "ext": "https://bitbucket.org/guot55/bhkj/rraw/main/TVBoxOSC/tvbox/js/动画片大全.js"
         },
+           {
+            "key": "荐片1",
+            "name": "荐片｜磁力",
+            "api": "csp_Jianpian",
+            "type": 3,
+            "ext": "https://api.ztcgi.com"
+        },
+        {
+            "key": "修罗",
+            "name": "修罗｜磁力",
+            "api": "csp_Xlys",
+            "type": 3,
+            "ext": "https://xl01.com.de"
+        },
+        {
+            "key": "七味",
+            "name": "七味｜磁力",
+            "type": 3,
+            "api": "csp_QnMp4",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "url": "https://www.pkmp4.xyz,https://www.qwnull.com,https://www.qwmkv.com,https://www.qwfilm.com,https://www.qnmp4.com,https://www.qnnull.com,https://www.qnhot.com"
+            }
+        },
 
     {
       "key": "push_agent",
