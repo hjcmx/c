@@ -955,6 +955,44 @@
                 "简介": "简介：&&"
             }
         },
+    {"key":"糯米",
+"name":"🍓糯米秒播",
+"jar":"https://6758.kstore.space/jar/fty.jar",
+"type":3,
+"categories":[
+"电视剧",
+"电影",
+"综艺",
+"动漫",
+"短剧"
+],
+"api":"csp_NmyswvGuard",
+"searchable":1,
+"changeable":1
+},
+{
+"key":"华数.py",
+"name":"🌾华数影视",
+"categories":[
+"少儿",
+"剧集",
+"电影",
+"新闻",
+"栏目"
+],
+"type":3,
+"api":"https://6758.kstore.space/lib/华数.py"
+},
+{
+"key":"红果短剧11",
+"name":"🍒红果短剧",
+"type":3,
+"api":"https://6758.kstore.space/lib/红果短剧.py",
+"searchable":0,
+"changeable":0,
+"quickSearch":0,
+"filterable":1
+},
         
          {
       "key": "csp_Kugou",
@@ -1083,6 +1121,60 @@
                 "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt"
             }
         },
+    {
+"key":"bilibili",
+"name":"🅱‍哔哩合集",
+"type":3,
+"api":"csp_BiliGuard",
+"searchable":1,
+"quickSearch":1,
+"filterable":1,
+"changeable":0,
+"style":{
+"type":"rect",
+"ratio":1.433
+},
+"ext":{
+"json":"https://6758.kstore.space/lib/bili001.txt"
+}
+},
+{
+"key":"bilixiqu",
+"name":"🅱‍哔哩戏曲",
+"type":3,
+"api":"csp_BiliGuard",
+"categories":[
+"潮剧"
+],
+"searchable":1,
+"quickSearch":1,
+"filterable":1,
+"changeable":0,
+"style":{
+"type":"rect",
+"ratio":1.433
+},
+"ext":{
+"json":"https://6758.kstore.space/lib/183E562_773_xiqu_20251130182006749newMediaImage.txt"
+}
+},
+{
+"key":"biliych",
+"name":"🅱‍哔哩歌曲",
+"type":3,
+"api":"csp_BiliGuard",
+"searchable":1,
+"quickSearch":1,
+"filterable":1,
+"changeable":0,
+"style":{
+"type":"rect",
+"ratio":1.433
+},
+"ext":{
+"json":"https://6758.kstore.space/lib/bilisong.txt"
+}
+},
    
         {
             "key": "元咲",
