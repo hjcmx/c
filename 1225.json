@@ -970,19 +970,7 @@
 "searchable":1,
 "changeable":1
 },
-{
-"key":"华数.py",
-"name":"🌾华数影视",
-"categories":[
-"少儿",
-"剧集",
-"电影",
-"新闻",
-"栏目"
-],
-"type":3,
-"api":"https://6758.kstore.space/lib/华数.py"
-},
+
 {
 "key":"红果短剧11",
 "name":"🍒红果短剧",
@@ -1122,7 +1110,7 @@
             }
         },
     {
-"key":"bilibili",
+"key":"bilibilia",
 "name":"🅱‍哔哩合集",
 "type":3,
 "api":"csp_BiliGuard",
@@ -1139,7 +1127,7 @@
 }
 },
 {
-"key":"bilixiqu",
+"key":"bilixiqua",
 "name":"🅱‍哔哩戏曲",
 "type":3,
 "api":"csp_BiliGuard",
@@ -1159,7 +1147,7 @@
 }
 },
 {
-"key":"biliych",
+"key":"biliycha",
 "name":"🅱‍哔哩歌曲",
 "type":3,
 "api":"csp_BiliGuard",
