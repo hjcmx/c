@@ -1005,6 +1005,30 @@
 "type":3,
 "api":"https://6758.kstore.space/lib/独播库.py"
 },
+    {
+"key":"miono4k.py",
+"name":"🌾米诺4K",
+"type":3,
+"api":"https://6758.kstore.space/lib/miono4k.py"
+},
+{
+"key":"kaifei4k.py",
+"name":"🌾咖啡4k",
+"type":3,
+"api":"https://6758.kstore.space/lib/kaifei4k.py"
+},
+    {
+"key":"豆酱4k.py",
+"name":"🌾豆酱4K",
+"type":3,
+"api":"https://6758.kstore.space/lib/豆酱4k.py"
+},
+    {
+"key":"4k聚合.py",
+"name":"🌾4K聚合",
+"type":3,
+"api":"https://6758.kstore.space/lib/4k聚合.py"
+},
         
          {
       "key": "csp_Kugou",
